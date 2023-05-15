@@ -15,3 +15,8 @@
 * upload local file to cloud
 * download file in cloud to local
 * ls - show file list of cloud/local
+
+#4 **서버에 필요한 요소**
+* mysql root 계정 존재해야 함
+* 실행파일 실행 시 mysql 라이브러리 다운 필요
+* 가상머신 실행 시 소켓 연결을 위해 브릿지 필요
